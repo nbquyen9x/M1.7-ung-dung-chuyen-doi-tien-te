@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ứng dụng chuyển đổi tiền tệ</title>
+  <script src="js.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<table>
+  <tr>
+    <th>Amount</th>
+    <th>From Currency</th>
+    <th>To Currency</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td>
+      <input type="text" placeholder="điền số tiền" id="amount"> <!-- gán id là amount -->
+    </td>
+    <td>
+      <select id="FromCurrency"> <!-- gán id là FromCurrency -->
+        <option value="25000">USD</option>
+        <option value="1">VND</option>
+      </select>
+    </td>
+    <td>
+      <select id="ToCurrency"> <!-- gán id là ToCurrency -->
+        <option value="1">VND</option>
+        <option value="25000">USD</option>
+      </select>
+    </td>
+    <td>
+      <button onclick="ChangeMoney()">Covert</button>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<div id="result"></div> <!-- gán id là result - hiển thị kết quả sau khi chạy -->
+
+
+
+</body>
+</html>

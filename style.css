@@ -1,0 +1,82 @@
+/* Thiết kế tổng thể body */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    display: flex;          /* kích hoạt thẻ body đứng ngay ngắn */
+    flex-direction: column; /* Để thẻ div id=result nằm dưới bảng */
+    align-items: center;
+    padding-top: 100px;
+}
+
+/* Thiết kế bảng giống cardvisit */
+table {
+    background-color: #ffffff;
+    padding: 60px;
+    border-radius: 20px;
+    box-shadow: 0 8px 16px 10px rgba(0, 0, 0, 0.2);
+    border-collapse: separate;  /* để các viền trong bảng tách nhau - dưới sẽ chỉnh được khoảng cách */
+    border-spacing: 30px 5px;
+}
+
+th {
+    text-align: left;
+    color: #666;
+    font-size: 15px;
+    text-transform: uppercase;    /* tất cả chữ viết hoa */
+    letter-spacing: 1px;          /* Tạo khoảng cách giữa các chữ cái cho thoáng */
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;         /* Hiệu ứng chuyển đổi mượt mà 0.3 giây */
+}
+
+select {
+    width: 60%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;         /* Hiệu ứng chuyển đổi mượt mà 0.3 giây */
+}
+
+/* Hiệu ứng khi người dùng click chuột vào ô nhập (Focus) */
+input:focus, select:focus {
+    border-color: #2ecc71;    /* Viền đổi sang màu xanh lá */
+    box-shadow: 0 0 8px rgba(46, 204, 113, 0.2); /* Ánh sáng xanh tỏa ra xung quanh */
+}
+
+/* NÚT BẤM CHUYỂN ĐỔI (CONVERT BUTTON) */
+button {
+    background-color: #2ecc71; /* Màu chủ đạo xanh lá mượt mà */
+    color: white;             /* Chữ màu trắng */
+    border: none;             /* Bỏ viền mặc định */
+    padding: 14px 26px;       /* Kích cỡ nút to rõ ràng */
+    border-radius: 6px;       /* Bo góc đồng bộ với ô nhập */
+    font-weight: bold;        /* Chữ đậm cho mạnh mẽ */
+    cursor: pointer;          /* Hiện hình bàn tay khi di chuột vào */
+    transition: 0.3s;         /* Hiệu ứng mượt mà */
+    font-size: 18px;
+    box-shadow: 1px 2px 3px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Hiệu ứng khi di chuột qua nút (Hover) */
+button:hover {
+    background-color: #27ae60; /* Màu đậm hơn một chút khi di chuột vào */
+    transform: translateY(-2px); /* Nút "nẩy" lên 2px cho sinh động */
+}
+
+/* HIỂN THỊ KẾT QUẢ */
+#result {
+    margin-top: 30px;         /* Cách bảng một khoảng rộng */
+    font-size: 24px;          /* Cỡ chữ to để dễ nhìn kết quả */
+    color: #2ecc71;           /* Màu xanh đen hiện đại */
+    font-weight: 700;         /* Độ đậm của chữ */
+}
+
